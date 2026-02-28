@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projekt — Inteligência que move projetos</title>
+  <meta name="description" content="Consultoria especializada em gestão de projetos de tecnologia, transformação digital, inovação e inteligência artificial. Curitiba, PR — Remoto para todo o Brasil." />
+  <meta property="og:title" content="Projekt — Inteligência que move projetos" />
+  <meta property="og:description" content="30+ anos de experiência em tecnologia. Gestão de projetos, transformação digital, inovação e IA para empresas que querem liderar o futuro." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://projekt.com.br" />
+  <meta name="theme-color" content="#08080f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:wght@300;400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Active nav link */
+    .nav-link.active { color: var(--text-primary); }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================
+     ANNOUNCEMENT BAR
+     ============================================================ -->
+<div class="announcement-bar" role="banner" aria-label="Informações rápidas">
+  <span class="ann-pulse" aria-hidden="true"></span>
+  <span>Curitiba &amp; Região Metropolitana&nbsp;<span class="ann-sep">·</span>&nbsp;Remoto para todo o Brasil&nbsp;<span class="ann-sep">·</span>&nbsp;Consultores com 30+ anos de experiência</span>
+  <a href="https://wa.me/5541999999999" class="ann-cta" target="_blank" rel="noopener noreferrer">
+    Fale agora
+    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<header class="nav" id="nav">
+  <div class="nav-container">
+
+    <!-- Logo (nav — pequeno/médio) -->
+    <a href="#" class="nav-logo" aria-label="Projekt — página inicial">
+      <svg width="32" height="32" viewBox="0 0 52 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="g-nav" x1="0" y1="0" x2="52" y2="60" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/>
+          </linearGradient>
+        </defs>
+        <path d="M26 2 L50 17 L50 43 L26 58 L2 43 L2 17 Z" stroke="url(#g-nav)" stroke-width="1.5" fill="rgba(129,140,248,0.07)" stroke-opacity="0.5"/>
+        <line x1="16" y1="17" x2="16" y2="43" stroke="url(#g-nav)" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="16" y1="17" x2="28" y2="17" stroke="url(#g-nav)" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M28 17 Q37 17 37 26 Q37 35 28 35" stroke="url(#g-nav)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <line x1="16" y1="35" x2="28" y2="35" stroke="url(#g-nav)" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="16" cy="17" r="3.5" fill="#F97316"/>
+        <circle cx="28" cy="17" r="2.5" fill="url(#g-nav)"/>
+        <circle cx="37" cy="26" r="2.5" fill="url(#g-nav)"/>
+        <circle cx="16" cy="35" r="2.5" fill="url(#g-nav)"/>
+        <circle cx="28" cy="35" r="2.5" fill="url(#g-nav)"/>
+        <circle cx="16" cy="43" r="2" fill="url(#g-nav)" opacity="0.5"/>
+      </svg>
+      <span class="nav-logo-text">PROJEKT</span>
+    </a>
+
+    <!-- Nav Links (desktop) -->
+    <nav class="nav-links" aria-label="Menu principal">
+      <a href="#servicos"    class="nav-link">Serviços</a>
+      <a href="#metodologia" class="nav-link">Metodologia</a>
+      <a href="#cases"       class="nav-link">Cases</a>
+      <a href="#sobre"       class="nav-link">Sobre</a>
+      <a href="#contato"     class="nav-link">Contato</a>
+    </nav>
+
+    <!-- Nav Actions -->
+    <div class="nav-actions">
+      <a href="https://wa.me/5541999999999" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+    <a href="#servicos"    class="nav-mobile-link">Serviços</a>
+    <a href="#metodologia" class="nav-mobile-link">Metodologia</a>
+    <a href="#cases"       class="nav-mobile-link">Cases</a>
+    <a href="#sobre"       class="nav-mobile-link">Sobre</a>
+    <a href="#contato"     class="nav-mobile-link">Contato</a>
+    <div class="nav-mobile-cta">
+      <a href="#contato" class="btn btn-outline btn-full">Iniciar Projeto</a>
+      <a href="https://wa.me/5541999999999" class="btn btn-primary btn-full" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="home" aria-label="Seção inicial">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-grid-pattern" aria-hidden="true"></div>
+
+  <div class="container hero-container">
+
+    <!-- Content -->
+    <div class="hero-content">
+      <div class="hero-tag reveal">
+        <span class="tag-dot" aria-hidden="true"></span>
+        Consultoria em Tecnologia &nbsp;·&nbsp; Curitiba, Brasil
+      </div>
+
+      <h1 class="hero-title reveal reveal-delay-1">
+        Inteligência<br>
+        <em class="gradient-text">que move</em><br>
+        projetos.
+      </h1>
+
+      <p class="hero-subtitle reveal reveal-delay-2">
+        Da concepção à entrega, gerenciamos projetos de tecnologia com metodologia comprovada,
+        experiência sênior e inteligência artificial. Presença em Curitiba e atuação remota
+        para todo o Brasil.
+      </p>
+
+      <div class="hero-actions reveal reveal-delay-3">
+        <a href="#contato" class="btn btn-primary btn-lg">Iniciar Projeto</a>
+        <a href="#servicos" class="btn btn-ghost btn-lg">
+          Conhecer Serviços
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-trust reveal reveal-delay-4">
+        <span>30+ anos de experiência</span>
+        <span class="trust-sep">·</span>
+        <span>150+ projetos entregues</span>
+        <span class="trust-sep">·</span>
+        <span>100+ clientes</span>
+      </div>
+    </div>
+
+    <!-- Ilustração (desktop) — Rede de nós representando gestão de projetos -->
+    <div class="hero-illustration reveal reveal-delay-2" aria-hidden="true">
+      <svg viewBox="0 0 500 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g-illus" x1="0" y1="0" x2="500" y2="460" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/>
+          </linearGradient>
+          <linearGradient id="g-orange" x1="0" y1="0" x2="1" y2="1">
+            <stop stop-color="#F97316"/><stop offset="1" stop-color="#FDBA74"/>
+          </linearGradient>
+          <filter id="glow"><feGaussianBlur stdDeviation="6" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          <filter id="glow-sm"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+
+        <!-- Background rings -->
+        <circle cx="250" cy="230" r="180" stroke="rgba(129,140,248,0.07)" stroke-width="1" class="net-ring"/>
+        <circle cx="250" cy="230" r="130" stroke="rgba(129,140,248,0.10)" stroke-width="1" class="net-ring" style="animation-delay:-1.5s"/>
+        <circle cx="250" cy="230" r="80"  stroke="rgba(129,140,248,0.14)" stroke-width="1" class="net-ring" style="animation-delay:-0.8s"/>
+
+        <!-- Orbit ring (animated) -->
+        <g class="hero-illus-orbit">
+          <circle cx="250" cy="50"  r="5" fill="#F97316" opacity="0.7" filter="url(#glow-sm)"/>
+          <circle cx="430" cy="230" r="4" fill="#818CF8" opacity="0.5"/>
+        </g>
+
+        <!-- Connection lines -->
+        <line x1="250" y1="230" x2="120" y2="100" stroke="url(#g-illus)" stroke-width="1.2" opacity="0.4" class="net-line"/>
+        <line x1="250" y1="230" x2="390" y2="110" stroke="url(#g-illus)" stroke-width="1.2" opacity="0.4" class="net-line" style="animation-delay:-1s"/>
+        <line x1="250" y1="230" x2="420" y2="280" stroke="url(#g-illus)" stroke-width="1.2" opacity="0.4" class="net-line" style="animation-delay:-2s"/>
+        <line x1="250" y1="230" x2="300" y2="380" stroke="url(#g-illus)" stroke-width="1.2" opacity="0.4" class="net-line" style="animation-delay:-0.5s"/>
+        <line x1="250" y1="230" x2="110" y2="310" stroke="url(#g-illus)" stroke-width="1.2" opacity="0.4" class="net-line" style="animation-delay:-1.8s"/>
+        <line x1="250" y1="230" x2="160" y2="390" stroke="url(#g-illus)" stroke-width="1.2" opacity="0.3" class="net-line" style="animation-delay:-2.5s"/>
+        <line x1="120" y1="100" x2="390" y2="110" stroke="rgba(129,140,248,0.15)" stroke-width="1" class="net-line" style="animation-delay:-0.3s"/>
+        <line x1="110" y1="310" x2="160" y2="390" stroke="rgba(129,140,248,0.15)" stroke-width="1" class="net-line" style="animation-delay:-1.2s"/>
+        <line x1="300" y1="380" x2="420" y2="280" stroke="rgba(129,140,248,0.15)" stroke-width="1" class="net-line" style="animation-delay:-2.2s"/>
+
+        <!-- Satellite nodes -->
+        <!-- Top-left: Gestão de Projetos -->
+        <g class="net-node" filter="url(#glow-sm)">
+          <circle cx="120" cy="100" r="32" fill="rgba(129,140,248,0.1)" stroke="url(#g-illus)" stroke-width="1.5"/>
+          <text x="120" y="95" text-anchor="middle" fill="#818CF8" font-size="9" font-family="'Roboto Mono',monospace" font-weight="500">GESTÃO</text>
+          <text x="120" y="108" text-anchor="middle" fill="#818CF8" font-size="9" font-family="'Roboto Mono',monospace" font-weight="500">PROJETOS</text>
+        </g>
+
+        <!-- Top-right: Transformação Digital -->
+        <g class="net-node" style="animation-delay:-1s" filter="url(#glow-sm)">
+          <circle cx="390" cy="110" r="32" fill="rgba(192,132,252,0.1)" stroke="#C084FC" stroke-width="1.5"/>
+          <text x="390" y="105" text-anchor="middle" fill="#C084FC" font-size="9" font-family="'Roboto Mono',monospace" font-weight="500">TRANSF.</text>
+          <text x="390" y="118" text-anchor="middle" fill="#C084FC" font-size="9" font-family="'Roboto Mono',monospace" font-weight="500">DIGITAL</text>
+        </g>
+
+        <!-- Right: IA -->
+        <g class="net-node" style="animation-delay:-2s" filter="url(#glow-sm)">
+          <circle cx="420" cy="280" r="30" fill="rgba(129,140,248,0.08)" stroke="url(#g-illus)" stroke-width="1.5"/>
+          <text x="420" y="275" text-anchor="middle" fill="#818CF8" font-size="10" font-family="'Roboto Mono',monospace" font-weight="500">IA</text>
+          <text x="420" y="290" text-anchor="middle" fill="#818CF8" font-size="8" font-family="'Roboto Mono',monospace">GEN·AI</text>
+        </g>
+
+        <!-- Bottom-right: Inovação -->
+        <g class="net-node" style="animation-delay:-0.7s" filter="url(#glow-sm)">
+          <circle cx="300" cy="380" r="28" fill="rgba(249,115,22,0.08)" stroke="#F97316" stroke-width="1.5" opacity="0.85"/>
+          <text x="300" y="375" text-anchor="middle" fill="#F97316" font-size="9" font-family="'Roboto Mono',monospace" font-weight="500">INOVAÇÃO</text>
+          <text x="300" y="388" text-anchor="middle" fill="#F97316" font-size="8" font-family="'Roboto Mono',monospace">ESTRATÉG.</text>
+        </g>
+
+        <!-- Bottom-left: PMO -->
+        <g class="net-node" style="animation-delay:-1.6s" filter="url(#glow-sm)">
+          <circle cx="160" cy="390" r="26" fill="rgba(129,140,248,0.07)" stroke="url(#g-illus)" stroke-width="1.5"/>
+          <text x="160" y="387" text-anchor="middle" fill="#818CF8" font-size="10" font-family="'Roboto Mono',monospace" font-weight="500">PMO</text>
+          <text x="160" y="400" text-anchor="middle" fill="#818CF8" font-size="8" font-family="'Roboto Mono',monospace">AGILE</text>
+        </g>
+
+        <!-- Left: Cloud/DevOps -->
+        <g class="net-node" style="animation-delay:-2.3s" filter="url(#glow-sm)">
+          <circle cx="110" cy="310" r="26" fill="rgba(192,132,252,0.07)" stroke="#C084FC" stroke-width="1.5"/>
+          <text x="110" y="307" text-anchor="middle" fill="#C084FC" font-size="9" font-family="'Roboto Mono',monospace" font-weight="500">CLOUD</text>
+          <text x="110" y="320" text-anchor="middle" fill="#C084FC" font-size="8" font-family="'Roboto Mono',monospace">DEVOPS</text>
+        </g>
+
+        <!-- Central HUB — Logo Projekt -->
+        <g filter="url(#glow)">
+          <circle cx="250" cy="230" r="52" fill="rgba(8,8,15,0.9)" stroke="url(#g-illus)" stroke-width="2"/>
+          <!-- Mini Logo P inside hub -->
+          <line x1="234" y1="210" x2="234" y2="250" stroke="url(#g-illus)" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="234" y1="210" x2="244" y2="210" stroke="url(#g-illus)" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M244 210 Q252 210 252 218 Q252 226 244 226" stroke="url(#g-illus)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <line x1="234" y1="226" x2="244" y2="226" stroke="url(#g-illus)" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="234" cy="210" r="3" fill="#F97316"/>
+          <circle cx="244" cy="210" r="2" fill="url(#g-illus)"/>
+          <circle cx="252" cy="218" r="2" fill="url(#g-illus)"/>
+          <circle cx="244" cy="226" r="2" fill="url(#g-illus)"/>
+          <text x="250" y="248" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="7.5" font-family="'Inter Tight',sans-serif" font-weight="700" letter-spacing="2">PROJEKT</text>
+        </g>
+
+        <!-- Small floating data chips -->
+        <g opacity="0.6" class="net-node" style="animation-delay:-0.4s">
+          <rect x="60" y="175" width="70" height="22" rx="4" fill="rgba(129,140,248,0.1)" stroke="rgba(129,140,248,0.3)" stroke-width="1"/>
+          <text x="95" y="190" text-anchor="middle" fill="#818CF8" font-size="8" font-family="'Roboto Mono',monospace">92% on-time</text>
+        </g>
+        <g opacity="0.5" class="net-node" style="animation-delay:-1.9s">
+          <rect x="330" y="155" width="80" height="22" rx="4" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.3)" stroke-width="1"/>
+          <text x="370" y="170" text-anchor="middle" fill="#F97316" font-size="8" font-family="'Roboto Mono',monospace">ROI comprovado</text>
+        </g>
+        <g opacity="0.5" class="net-node" style="animation-delay:-2.7s">
+          <rect x="330" y="330" width="66" height="22" rx="4" fill="rgba(129,140,248,0.1)" stroke="rgba(129,140,248,0.3)" stroke-width="1"/>
+          <text x="363" y="345" text-anchor="middle" fill="#818CF8" font-size="8" font-family="'Roboto Mono',monospace">150+ projetos</text>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Logo grande centralizado (mobile only) -->
+    <div class="hero-logo-center">
+      <svg width="90" height="104" viewBox="0 0 52 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="g-hero-mob" x1="0" y1="0" x2="52" y2="60" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/>
+          </linearGradient>
+        </defs>
+        <path d="M26 2 L50 17 L50 43 L26 58 L2 43 L2 17 Z" stroke="url(#g-hero-mob)" stroke-width="1.5" fill="rgba(129,140,248,0.07)" stroke-opacity="0.5"/>
+        <line x1="16" y1="17" x2="16" y2="43" stroke="url(#g-hero-mob)" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="16" y1="17" x2="28" y2="17" stroke="url(#g-hero-mob)" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M28 17 Q37 17 37 26 Q37 35 28 35" stroke="url(#g-hero-mob)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <line x1="16" y1="35" x2="28" y2="35" stroke="url(#g-hero-mob)" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="16" cy="17" r="3.5" fill="#F97316"/>
+        <circle cx="28" cy="17" r="2.5" fill="url(#g-hero-mob)"/>
+        <circle cx="37" cy="26" r="2.5" fill="url(#g-hero-mob)"/>
+        <circle cx="16" cy="35" r="2.5" fill="url(#g-hero-mob)"/>
+        <circle cx="28" cy="35" r="2.5" fill="url(#g-hero-mob)"/>
+        <circle cx="16" cy="43" r="2" fill="url(#g-hero-mob)" opacity="0.5"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="scroll-indicator" aria-hidden="true"><div class="scroll-line"></div></div>
+</section>
+
+<!-- ============================================================
+     STATS
+     ============================================================ -->
+<section class="stats-section" aria-label="Números da Projekt">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="stat-value-wrap">
+          <span class="stat-number" data-target="30">0</span>
+          <span class="stat-suffix">+</span>
+        </div>
+        <div class="stat-label">Anos de experiência</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-1">
+        <div class="stat-value-wrap">
+          <span class="stat-number" data-target="150">0</span>
+          <span class="stat-suffix">+</span>
+        </div>
+        <div class="stat-label">Projetos entregues</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <div class="stat-value-wrap">
+          <span class="stat-number" data-target="100">0</span>
+          <span class="stat-suffix">+</span>
+        </div>
+        <div class="stat-label">Clientes atendidos</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <div class="stat-value-wrap">
+          <span class="stat-number" data-target="12">0</span>
+          <span class="stat-suffix">+</span>
+        </div>
+        <div class="stat-label">Setores de atuação</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICES
+     ============================================================ -->
+<section class="services-section" id="servicos" aria-label="Serviços">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">O que fazemos</div>
+      <h2 class="section-title">
+        Especialistas em cada<br>
+        <span class="gradient-text">etapa da sua jornada digital</span>
+      </h2>
+      <p class="section-subtitle">
+        Do diagnóstico à entrega, dominamos as competências que transformam tecnologia
+        em resultado concreto de negócio.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- Gestão de Projetos -->
+      <article class="service-card card reveal reveal-delay-1">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="2"/><path d="M9 12h6M9 16h4"/>
+          </svg>
+        </div>
+        <span class="card-badge">Core Service</span>
+        <h3 class="card-title">Gestão de Projetos de Tecnologia</h3>
+        <p class="card-desc">Estruturamos e gerenciamos projetos com as melhores práticas do mercado: PMO, Scrum, SAFe, Kanban e PMBOK — metodologia adaptada à realidade e aos objetivos da sua empresa.</p>
+        <div class="card-tags">
+          <span>PMO</span><span>Agile</span><span>Scrum</span><span>SAFe</span><span>PMBOK</span>
+        </div>
+      </article>
+
+      <!-- Transformação Digital -->
+      <article class="service-card card reveal reveal-delay-2">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+        </div>
+        <span class="card-badge">Estratégia</span>
+        <h3 class="card-title">Transformação Digital</h3>
+        <p class="card-desc">Mapeamos, redesenhamos e digitalizamos processos. Modernizamos sistemas legados e preparamos sua empresa para operar e competir no mundo digital com eficiência e escala.</p>
+        <div class="card-tags">
+          <span>Processos</span><span>Cloud</span><span>DevOps</span><span>APIs</span><span>Legado</span>
+        </div>
+      </article>
+
+      <!-- Inovação -->
+      <article class="service-card card reveal reveal-delay-3">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+          </svg>
+        </div>
+        <span class="card-badge">Inovação</span>
+        <h3 class="card-title">Inovação Estratégica</h3>
+        <p class="card-desc">Criamos labs de inovação, aceleramos MVPs e estruturamos a cultura de experimentação. Transformamos ideias em produtos digitais com velocidade, foco e governança.</p>
+        <div class="card-tags">
+          <span>Design Thinking</span><span>MVP</span><span>OKR</span><span>Labs</span>
+        </div>
+      </article>
+
+      <!-- IA -->
+      <article class="service-card card reveal reveal-delay-4">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a4 4 0 014 4v1h1a2 2 0 012 2v2a2 2 0 01-2 2h-1v1a4 4 0 01-8 0v-1H7a2 2 0 01-2-2V9a2 2 0 012-2h1V6a4 4 0 014-4z"/><circle cx="9" cy="10" r="1"/><circle cx="15" cy="10" r="1"/><path d="M9 15s1 1 3 1 3-1 3-1"/>
+          </svg>
+        </div>
+        <span class="card-badge">Tecnologia</span>
+        <h3 class="card-title">Inteligência Artificial</h3>
+        <p class="card-desc">Identificamos oportunidades e implementamos soluções de IA generativa, automação inteligente, analytics avançado, LLMs, chatbots e modelos preditivos para seu negócio crescer.</p>
+        <div class="card-tags">
+          <span>Gen AI</span><span>LLMs</span><span>ML</span><span>Analytics</span><span>Automação</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     METHODOLOGY
+     ============================================================ -->
+<section class="methodology-section" id="metodologia" aria-label="Metodologia">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Como trabalhamos</div>
+      <h2 class="section-title">
+        Uma abordagem que<br>
+        <span class="gradient-text">entrega resultados reais</span>
+      </h2>
+    </div>
+
+    <div class="methodology-steps">
+      <div class="method-step reveal">
+        <div class="step-number">01</div>
+        <h3>Diagnóstico</h3>
+        <p>Imersão profunda no seu contexto. Entendemos desafios, mapeamos processos e identificamos oportunidades com uma visão 360° do negócio e da tecnologia.</p>
+      </div>
+      <div class="method-step reveal reveal-delay-1">
+        <div class="step-number">02</div>
+        <h3>Estratégia</h3>
+        <p>Desenhamos um plano de ação sob medida, com escopo claro, ROI definido e entregas mensuráveis alinhadas aos seus objetivos de negócio e ao orçamento disponível.</p>
+      </div>
+      <div class="method-step reveal reveal-delay-2">
+        <div class="step-number">03</div>
+        <h3>Execução</h3>
+        <p>Gerenciamos com rigor metodológico, transparência radical e agilidade. Times multidisciplinares sob liderança sênior, do kick-off à entrega, sem surpresas.</p>
+      </div>
+      <div class="method-step reveal reveal-delay-3">
+        <div class="step-number">04</div>
+        <h3>Evolução</h3>
+        <p>Monitoramos KPIs, aprendemos com os dados e evoluímos continuamente. Seu projeto não termina na entrega — é aí que o crescimento real começa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CASES
+     ============================================================ -->
+<section class="cases-section" id="cases" aria-label="Cases de sucesso">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Cases de Sucesso</div>
+      <h2 class="section-title">
+        Projetos que<br>
+        <span class="gradient-text">transformaram negócios</span>
+      </h2>
+    </div>
+
+    <div class="cases-grid">
+
+      <article class="case-card card reveal reveal-delay-1">
+        <div class="case-category">Transformação Digital</div>
+        <h3>Varejo Omnichannel</h3>
+        <p>Integração completa de canais físicos e digitais para grande varejista brasileiro, com plataforma unificada de customer experience e backend modernizado em cloud.</p>
+        <div class="case-results">
+          <div class="result-item">
+            <span class="result-value">60%</span>
+            <span class="result-label">redução no time-to-market</span>
+          </div>
+          <div class="result-item">
+            <span class="result-value">R$ 2M</span>
+            <span class="result-label">economizados no 1° ano</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="case-card card reveal reveal-delay-2">
+        <div class="case-category">Gestão de Projetos</div>
+        <h3>PMO Corporativo em Fintech</h3>
+        <p>Estruturação completa do escritório de projetos de tecnologia, com governança, processos, ferramentas e capacitação da equipe para uma fintech em crescimento acelerado.</p>
+        <div class="case-results">
+          <div class="result-item">
+            <span class="result-value">40+</span>
+            <span class="result-label">projetos gerenciados</span>
+          </div>
+          <div class="result-item">
+            <span class="result-value">92%</span>
+            <span class="result-label">on-time delivery</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="case-card card reveal reveal-delay-3">
+        <div class="case-category">Inteligência Artificial</div>
+        <h3>IA Preditiva em Logística</h3>
+        <p>Implementação de modelo de machine learning para previsão de demanda e otimização de estoque para operadora logística regional com múltiplos centros de distribuição.</p>
+        <div class="case-results">
+          <div class="result-item">
+            <span class="result-value">35%</span>
+            <span class="result-label">redução em custos</span>
+          </div>
+          <div class="result-item">
+            <span class="result-value">98%</span>
+            <span class="result-label">acuracidade preditiva</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT (with medium logo)
+     ============================================================ -->
+<section class="about-section" id="sobre" aria-label="Sobre a Projekt">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Visual (logo médio + decoração) -->
+      <div class="about-visual reveal">
+        <svg width="220" height="256" viewBox="0 0 52 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logomarca Projekt" role="img">
+          <defs>
+            <linearGradient id="g-about" x1="0" y1="0" x2="52" y2="60" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/>
+            </linearGradient>
+          </defs>
+          <path d="M26 2 L50 17 L50 43 L26 58 L2 43 L2 17 Z" stroke="url(#g-about)" stroke-width="1.5" fill="rgba(129,140,248,0.07)" stroke-opacity="0.5"/>
+          <line x1="16" y1="17" x2="16" y2="43" stroke="url(#g-about)" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="16" y1="17" x2="28" y2="17" stroke="url(#g-about)" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M28 17 Q37 17 37 26 Q37 35 28 35" stroke="url(#g-about)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <line x1="16" y1="35" x2="28" y2="35" stroke="url(#g-about)" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="16" cy="17" r="3.5" fill="#F97316"/>
+          <circle cx="28" cy="17" r="2.5" fill="url(#g-about)"/>
+          <circle cx="37" cy="26" r="2.5" fill="url(#g-about)"/>
+          <circle cx="16" cy="35" r="2.5" fill="url(#g-about)"/>
+          <circle cx="28" cy="35" r="2.5" fill="url(#g-about)"/>
+          <circle cx="16" cy="43" r="2" fill="url(#g-about)" opacity="0.5"/>
+        </svg>
+        <div class="about-wordmark">
+          <span style="font-family:'Inter Tight',sans-serif;font-size:1.8rem;font-weight:800;letter-spacing:0.15em;color:var(--text-primary)">PROJEKT</span>
+          <span style="font-family:'Roboto Mono',monospace;font-size:0.7rem;color:var(--text-muted);letter-spacing:0.08em;margin-top:4px">projekt.com.br</span>
+        </div>
+        <div class="about-location">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Curitiba, Paraná — Brasil
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="about-content reveal reveal-delay-2">
+        <div class="section-tag">Quem somos</div>
+        <h2 class="section-title">
+          Curitiba na raiz,<br>
+          <span class="gradient-text">Brasil no horizonte</span>
+        </h2>
+        <p>Somos uma consultoria especializada em projetos de tecnologia, com sede em Curitiba e atuação em todo o Brasil. Nossa equipe reúne consultores com mais de 30 anos de experiência em gestão de projetos, transformação digital e inovação para empresas dos mais variados setores.</p>
+        <p>Acreditamos que a diferença entre projetos que falham e projetos que transformam está na gestão. Por isso, combinamos metodologia comprovada com tecnologia de ponta e inteligência artificial para entregar resultados concretos, no prazo e dentro do orçamento.</p>
+        <p>Atendemos presencialmente Curitiba e a Região Metropolitana, e remotamente qualquer empresa do Brasil que queira elevar o nível dos seus projetos de tecnologia.</p>
+        <div class="about-highlights">
+          <div class="highlight">
+            <strong>Sede</strong>
+            <span>Curitiba, PR</span>
+          </div>
+          <div class="highlight">
+            <strong>Atuação</strong>
+            <span>Todo o Brasil</span>
+          </div>
+          <div class="highlight">
+            <strong>Expertise</strong>
+            <span>30+ anos</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS
+     ============================================================ -->
+<section class="testimonials-section" aria-label="Depoimentos de clientes">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Depoimentos</div>
+      <h2 class="section-title">
+        O que dizem<br>
+        <span class="gradient-text">nossos clientes</span>
+      </h2>
+    </div>
+
+    <div class="testimonials-grid">
+
+      <article class="testimonial-card card reveal reveal-delay-1">
+        <div class="quote-mark" aria-hidden="true">"</div>
+        <p class="quote-text">A Projekt transformou a forma como gerenciamos tecnologia. Finalmente temos visibilidade, controle e previsibilidade nos nossos projetos. O ROI foi comprovado em menos de um trimestre.</p>
+        <div class="quote-author">
+          <div class="author-avatar" aria-hidden="true">CM</div>
+          <div>
+            <div class="author-name">Carlos Mendes</div>
+            <div class="author-role">CTO · Fintech Líder, Curitiba</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card card reveal reveal-delay-2">
+        <div class="quote-mark" aria-hidden="true">"</div>
+        <p class="quote-text">Em 6 meses, a equipe da Projekt implementou um PMO que tentávamos estruturar há anos internamente. Resultado acima de todas as expectativas. Recomendo sem reservas.</p>
+        <div class="quote-author">
+          <div class="author-avatar" aria-hidden="true">AF</div>
+          <div>
+            <div class="author-name">Ana Paula Ferreira</div>
+            <div class="author-role">Diretora de Inovação · Grupo Varejista</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card card reveal reveal-delay-3">
+        <div class="quote-mark" aria-hidden="true">"</div>
+        <p class="quote-text">A expertise em IA da Projekt é excepcional. Implementaram uma solução preditiva que literalmente mudou nossa operação logística. ROI positivo em menos de 4 meses de uso.</p>
+        <div class="quote-author">
+          <div class="author-avatar" aria-hidden="true">RA</div>
+          <div>
+            <div class="author-name">Roberto Alves</div>
+            <div class="author-role">CEO · Logística do Sul</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT
+     ============================================================ -->
+<section class="contact-section" id="contato" aria-label="Entre em contato">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Info -->
+      <div class="contact-info reveal">
+        <div class="section-tag">Contato</div>
+        <h2 class="section-title">
+          Pronto para<br>
+          <span class="gradient-text">mover seu projeto?</span>
+        </h2>
+        <p>Conte-nos sobre seu desafio. Nossa equipe entrará em contato em até 1 dia útil para uma conversa inicial sem compromisso.</p>
+
+        <div class="contact-links">
+          <a href="mailto:contato@projekt.com.br" class="contact-link-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            contato@projekt.com.br
+          </a>
+          <a href="https://wa.me/5541999999999" class="contact-link-item wa" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            +55 (41) 9 9999-9999
+          </a>
+          <div class="contact-link-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Curitiba, PR &nbsp;·&nbsp; Remoto para o Brasil
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="reveal reveal-delay-2">
+        <form class="contact-form-card card" id="contact-form" novalidate aria-label="Formulário de contato">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nome">Nome *</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="empresa">Empresa</label>
+              <input type="text" id="empresa" name="empresa" placeholder="Nome da empresa" autocomplete="organization" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="telefone">WhatsApp</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="+55 (41) 9 9999-9999" autocomplete="tel" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="servico">Serviço de interesse</label>
+            <select id="servico" name="servico">
+              <option value="">Selecione um serviço…</option>
+              <option value="gestao">Gestão de Projetos de Tecnologia</option>
+              <option value="transformacao">Transformação Digital</option>
+              <option value="inovacao">Inovação Estratégica</option>
+              <option value="ia">Inteligência Artificial</option>
+              <option value="outro">Outro / Não sei ainda</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Mensagem *</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte sobre seu projeto, desafio ou necessidade…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full btn-lg">
+            Enviar Mensagem
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <p class="form-privacy">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:inline;vertical-align:middle;margin-right:4px"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Seus dados estão protegidos. Nunca compartilhamos informações com terceiros.
+          </p>
+        </form>
+        <div id="form-success" style="display:none;flex-direction:column;align-items:center;gap:16px;padding:48px 32px;text-align:center;">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#4ADE80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <h3 style="font-family:var(--font-tight);font-size:1.3rem;font-weight:700">Mensagem enviada!</h3>
+          <p style="color:var(--text-secondary);font-size:0.925rem">Entraremos em contato em até 1 dia útil. Obrigado pelo interesse na Projekt.</p>
+          <a href="https://wa.me/5541999999999" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Ou fale agora pelo WhatsApp</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER (logo pequeno)
+     ============================================================ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-top">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="footer-brand-logo">
+          <!-- Logo pequeno -->
+          <svg width="28" height="33" viewBox="0 0 52 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Projekt" role="img">
+            <defs>
+              <linearGradient id="g-footer" x1="0" y1="0" x2="52" y2="60" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/>
+              </linearGradient>
+            </defs>
+            <path d="M26 2 L50 17 L50 43 L26 58 L2 43 L2 17 Z" stroke="url(#g-footer)" stroke-width="1.5" fill="rgba(129,140,248,0.07)" stroke-opacity="0.5"/>
+            <line x1="16" y1="17" x2="16" y2="43" stroke="url(#g-footer)" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="16" y1="17" x2="28" y2="17" stroke="url(#g-footer)" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M28 17 Q37 17 37 26 Q37 35 28 35" stroke="url(#g-footer)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <line x1="16" y1="35" x2="28" y2="35" stroke="url(#g-footer)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="16" cy="17" r="3.5" fill="#F97316"/>
+            <circle cx="28" cy="17" r="2.5" fill="url(#g-footer)"/>
+            <circle cx="37" cy="26" r="2.5" fill="url(#g-footer)"/>
+            <circle cx="16" cy="35" r="2.5" fill="url(#g-footer)"/>
+            <circle cx="28" cy="35" r="2.5" fill="url(#g-footer)"/>
+            <circle cx="16" cy="43" r="2" fill="url(#g-footer)" opacity="0.5"/>
+          </svg>
+          <span class="footer-brand-name">PROJEKT</span>
+        </div>
+        <p>Inteligência que move projetos. Consultoria especializada em tecnologia para empresas que querem liderar o futuro digital.</p>
+        <div style="font-family:var(--font-mono);font-size:0.7rem;color:var(--text-muted);letter-spacing:0.06em;">
+          Curitiba, Paraná &nbsp;·&nbsp; Brasil
+        </div>
+      </div>
+
+      <!-- Links -->
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Serviços</h4>
+          <a href="#servicos">Gestão de Projetos</a>
+          <a href="#servicos">Transformação Digital</a>
+          <a href="#servicos">Inovação Estratégica</a>
+          <a href="#servicos">Inteligência Artificial</a>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <a href="#sobre">Sobre nós</a>
+          <a href="#metodologia">Metodologia</a>
+          <a href="#cases">Cases</a>
+          <a href="#contato">Contato</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <a href="mailto:contato@projekt.com.br">contato@projekt.com.br</a>
+          <a href="https://wa.me/5541999999999" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <span>Curitiba, PR</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 Projekt Consultoria em Tecnologia. Todos os direitos reservados.</span>
+      <div class="footer-social">
+
+        <!-- LinkedIn -->
+        <a href="https://linkedin.com/company/projektbr" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/projektbr" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/projektbr" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp FAB -->
+<a href="https://wa.me/5541999999999" class="whatsapp-fab" id="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Fale pelo WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
